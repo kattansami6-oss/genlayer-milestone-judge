@@ -71,3 +71,9 @@ On-chain scenarios, including prompt-injection and appeal cases, are listed in [
 - Evidence must be a public `https://` page; private repos and login-walled pages will score as missing evidence.
 - Only the first 12,000 characters of the fetched page are evaluated, so evidence pages should lead with the proof.
 - Reputation is a simple internal score, not a token and not transferable.
+
+## Deployed contract (Studionet)
+
+- Address: `0x98E63fde84eFf9B33811f42506243817D563e71E`
+- Explorer: https://explorer-studio.genlayer.com/address/0x98E63fde84eFf9B33811f42506243817D563e71E
+- Studio: open [GenLayer Studio](https://studio.genlayer.com) and import the contract by the address above to interact with the deployed instance.
